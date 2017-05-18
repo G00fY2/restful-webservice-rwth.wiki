@@ -44,8 +44,8 @@ _Das gesuchte Collect wurde gefunden und wird ausgegeben._
 
 ### Operation: ###
   * DELETE
-### Struktur zwischen Ressourcen: ###
-  * ---
+## Struktur zwischen Ressourcen: ##
+
 ### Zugriffskontrolle auf Operationen: ###
   * DELETE (Admin)
 _Nur einem Admin ist es möglich ein Collect zu löschen._
