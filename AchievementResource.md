@@ -29,8 +29,7 @@ Ausgabe:
 
 
 
-### Zugriffskontrolle auf Operation: ###
-  * ...
+## Zugriffskontrolle auf Operation: ##
 
 ### HTTP Status Codes (Fehlerfall): ###
 
@@ -57,8 +56,7 @@ Eingabe:
 `{'description':<DESCRIPTION>,'name':<NAME>,'url':<URL>}`
 
 
-### Struktur zwischen Ressourcen: ###
-  * ...
+## Struktur zwischen Ressourcen: ##
 ### Zugriffskontrolle auf Operationen: ###
   * PUT (Admin)
 _Nur einem Admin ist es möglich ein Achievement zu ändern._
@@ -82,8 +80,7 @@ _Das Achievement wurde erfolgreich geändert._
 
 ### Operation: ###
   * DELETE
-### Struktur zwischen Ressourcen: ###
-  * ...
+## Struktur zwischen Ressourcen: ##
 ### Zugriffskontrolle auf Operationen: ###
   * DELETE (Admin)
 _Nur einem Admin ist es möglich ein Achievement zu löschen._
