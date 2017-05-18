@@ -1,1 +1,1 @@
-Welcome to the restful-webservice-rwth wiki!
+Migrated wiki contents from Google Code
